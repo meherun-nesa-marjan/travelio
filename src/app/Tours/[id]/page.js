@@ -94,7 +94,7 @@ export default function TourDetails() {
             {tour.tourPlan.map((plan, idx) => (
               <li key={idx} className="mb-10 ms-6">
                 {/* Circle icon */}
-                <span className="absolute flex items-center text-center justify-center w-6 h-6 bg-blue-100 rounded-full -start-3 ring-8 ring-white dark:ring-gray-900 dark:bg-blue-900">
+                <span className="absolute flex items-center text-center mx-auto justify-center w-6 h-6 bg-blue-100 rounded-full -start-3 ring-8 ring-white dark:ring-gray-900 dark:bg-blue-900">
                   <PiButterflyLight size={'20'} className="text-[#137257] font-bold mr-2" />
                   <path d="M20 4a2 2 0 0 0-2-2h-2V1a1 1 0 0 0-2 0v1h-3V1a1 1 0 0 0-2 0v1H6V1a1 1 0 0 0-2 0v1H2a2 2 0 0 0-2 2v2h20V4ZM0 18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8H0v10Zm5-8h10a1 1 0 0 1 0 2H5a1 1 0 0 1 0-2Z" />
 
@@ -130,7 +130,7 @@ export default function TourDetails() {
               <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
                 {tour.gallery.map((img, idx) => (
                   <div key={idx} className="relative w-full h-48">
-                    <img src={img} alt={`Gallery ${idx + 1}`} fill className="object-cover rounded-lg" />
+                    <img src={img} alt={`Gallery ${idx + 1}`} fill className="object-cover rounded-lg max-h-44" />
                   </div>
                 ))}
               </div>
@@ -139,7 +139,7 @@ export default function TourDetails() {
 
           {/* Reviews */}
           {tour.reviews && tour.reviews.length > 0 && (
-            <div className="mb-6">
+            <div className="my-6">
               <h2 className="text-2xl font-bold mb-3">Reviews</h2>
               <ol className="border border-gray-100 rounded-lg bg-gray-50 divide-y divide-gray-200">
                 {tour.reviews.map((rev, idx) => (
