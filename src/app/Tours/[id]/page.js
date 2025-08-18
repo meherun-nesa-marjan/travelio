@@ -130,7 +130,7 @@ export default function TourDetails() {
               <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
                 {tour.gallery.map((img, idx) => (
                   <div key={idx} className="relative w-full h-48">
-                    <img src={img} alt={`Gallery ${idx + 1}`} fill className="object-cover rounded-lg max-h-44" />
+                    <img src={img} alt={`Gallery ${idx + 1}`} fill className="object-cover rounded-lg max-h-full" />
                   </div>
                 ))}
               </div>
