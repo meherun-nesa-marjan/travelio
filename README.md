@@ -1,4 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Travlio
+
+Travlio is a modern travel booking platform that allows users to explore, book, and manage tours easily. This project is built using React and Tailwind CSS, providing a responsive and interactive user experience.
+
+---
+
+## Features
+
+- Browse and search for tours
+- View tour details and pricing
+- Responsive design for desktop and mobile
+- Interactive UI components with modern styling
+
+---
+
+## Technologies Used
+
+- **Frontend:** React.js
+- **Styling:** Tailwind CSS
+- **State Management:** [if used, e.g., Redux or Context API]
+- **Routing:** React Router
+- **Other Libraries/Packages:**
+  - `axios` – For API requests
+  - `react-icons` – For icons
+  - `swiper` – For sliders and carousels
+  - `react-rating` – For rating components
+  - [Add any other dependencies here]
+
+---
+
+## Installation & Setup
+
+Follow these steps to run the project locally:
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/your-username/travlio.git
+cd travlio
+
 
 ## Getting Started
 
