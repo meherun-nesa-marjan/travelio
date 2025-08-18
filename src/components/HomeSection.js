@@ -69,7 +69,7 @@ export default function HomeSection() {
 
                     </div>
                 </div>
-                <div className="bg-white w-3xl rounded-3xl py-2 pl-5 my-10">About Ourself</div>
+                <div className="bg-white max-w-3xl rounded-3xl py-2 pl-5 my-10">About Ourself</div>
                 <div className="bg-white my-5 p-10 rounded-xl">
                     
 

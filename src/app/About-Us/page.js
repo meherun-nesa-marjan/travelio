@@ -8,7 +8,7 @@ export default function AboutUs() {
             <h2 className="text-3xl font-bold text-center py-10 text-[#137257]">About Travelio</h2>
             <div className="bg-[#DAEBE8] w-full py-8">
 
-                <div className="grid w-7xl mx-auto md:grid-cols-2 items-center">
+                <div className="grid max-w-7xl mx-auto md:grid-cols-2 items-center">
                     <div>
                         <Image
                             src="/Images/about.jpg"
@@ -43,7 +43,7 @@ export default function AboutUs() {
                 </h2>
             </div>
             <div className="bg-[#DAEBE8] py-10">
-                <div className="w-7xl mx-auto grid md:grid-cols-2 gap-8">
+                <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8">
                     {[
                         {
                             title: "Free Cancellation & Booking Policy",
@@ -80,7 +80,7 @@ export default function AboutUs() {
                     ].map((item, idx) => (
                         <div
                             key={idx}
-                            className="p-5 hover:shadow-md transition flex flex-col items-center text-center  rounded-xl"
+                            className="p-5 hover:shadow-md transition lg:flex flex-col items-center text-center  rounded-xl"
                         >
                             <PiButterflyLight size={50} className="text-[#137257] mb-3" />
                             <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
