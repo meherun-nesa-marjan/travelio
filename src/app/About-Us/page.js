@@ -8,7 +8,7 @@ export default function AboutUs() {
             <h2 className="text-3xl font-bold text-center py-10 text-[#137257]">About Travelio</h2>
             <div className="bg-[#DAEBE8] w-full py-8">
 
-                <div className="grid max-w-7xl mx-auto md:grid-cols-2 items-center">
+                <div className="grid w-[90%] lg:max-w-7xl mx-auto md:grid-cols-2 items-center">
                     <div>
                         <Image
                             src="/Images/about.jpg"
