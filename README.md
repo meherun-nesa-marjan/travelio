@@ -1,4 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Travlio
+
+Travlio is a modern travel booking platform that allows users to explore, book, and manage tours easily. This project is built using React and Tailwind CSS, providing a responsive and interactive user experience.
+
+---
+
+## Features
+
+- Browse and search for tours
+- View tour details and pricing
+- Responsive design for desktop and mobile
+- Interactive UI components with modern styling
+
+---
+
+## Technologies Used
+
+- **Frontend:** Next.js
+- **Styling:** Tailwind CSS
+- **Routing:** Next.js built-in routing
+- **Other Libraries/Packages:**
+  - `react-icons` – For icons
+  - `swiper` – For sliders and carousels
+  - `next/image` – For optimized image handling
+
+---
+
+## Installation & Setup
+
+Follow these steps to run the project locally:
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/meherun-nesa-marjan/travelio.git
+```
+
 
 ## Getting Started
 
@@ -16,18 +52,11 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Live Link
+https://travelio-seven.vercel.app/
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
 ## Deploy on Vercel
 
