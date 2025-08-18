@@ -51,7 +51,7 @@ export default function Navbar() {
 
         {/* Navbar End */}
         <div className="navbar-end">
-          <a className="btn bg-[#137257] text-white">Book Now</a>
+          <a className="btn bg-[#137257] text-white hidden lg:flex">Book Now</a>
 
           {/* Mobile Dropdown */}
           <div className="dropdown">

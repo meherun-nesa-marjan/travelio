@@ -63,7 +63,7 @@ export default function ToursGrid() {
           </select>
         </div>
 
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 sm:grid-cols-1 md:grid-cols-2  lg:grid-cols-3">
           {filteredTours.length > 0 ? (
             filteredTours.map((tour) => (
               <div
