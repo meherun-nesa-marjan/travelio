@@ -1,10 +1,12 @@
 import Banner from "@/components/Banner";
-import Image from "next/image";
+import ToursGrid from "@/components/ToursGrid";
+
 
 export default function Home() {
   return (
     <div className="">
    <Banner></Banner>
+   <ToursGrid limit={6} showSearch={true} />
     </div>
   );
 }

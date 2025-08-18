@@ -44,7 +44,7 @@ export default function App() {
       >
         <SwiperSlide>
           <div className="bg-[url('/Images/Boat.jpg')] bg-cover bg-center">
-            <div className='w-7xl mx-auto py-48 text-white'>
+            <div className='w-7xl mx-auto py-44 text-white'>
               <h1 className="text-4xl md:text-6xl font-bold ">
                 Discover the Land of Rivers
               </h1>
@@ -57,7 +57,7 @@ export default function App() {
         </SwiperSlide>
         <SwiperSlide>
           <div className="bg-[url('/Images/3.jpg')] bg-cover bg-center">
-            <div className='w-7xl mx-auto py-48 text-white'>
+            <div className='w-7xl mx-auto py-44 text-white'>
               <h1 className="text-4xl md:text-6xl font-bold ">
                 Discover the Natural Beauty of Bangladesh
               </h1>
@@ -72,7 +72,7 @@ export default function App() {
         </SwiperSlide>
         <SwiperSlide>
           <div className="bg-[url('/Images/4.jpg')] bg-cover bg-center">
-            <div className='w-7xl mx-auto py-48 text-white'>
+            <div className='w-7xl mx-auto py-44 text-white'>
               <h1 className="text-4xl md:text-6xl font-bold ">
                 Adventure Awaits in the Hills
               </h1>
