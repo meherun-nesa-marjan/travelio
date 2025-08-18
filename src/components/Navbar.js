@@ -12,6 +12,7 @@ export default function Navbar() {
     { name: "Tours", href: "/Tours" },
     { name: "About Us", href: "/About-Us" },
     { name: "Contact Us", href: "/Contact-Us" },
+    { name: "Services", href: "/Services" },
   ];
 
   return (
@@ -38,7 +39,7 @@ export default function Navbar() {
                   className={`px-3 py-2 transition ${
                     pathname === link.href
                       ? "text-[#137257] font-semibold border-b-2 border-[#137257]"
-                      : "text-gray-700 hover:text-primary"
+                      : "text-gray-700"
                   }`}
                 >
                   {link.name}
