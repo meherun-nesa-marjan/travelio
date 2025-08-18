@@ -41,13 +41,13 @@ export default function TourDetails() {
         {/* Tour Main Image */}
         <div className="relative w-full h-96">
           <div>
-              <Image
-                src={tour.image}
-                alt={tour.title}
-                fill
-                className="object-cover"
-              />
-            </div>      
+            <Image
+              src={tour.image}
+              alt={tour.title}
+              fill
+              className="object-cover"
+            />
+          </div>
         </div>
 
         {/* About */}
@@ -80,7 +80,7 @@ export default function TourDetails() {
               <h3 className="font-semibold">Not Included</h3>
               <ul className=" text-gray-600">
                 {tour.notIncluded.map((item, idx) => (
-                   <li key={idx} className="flex items-center"><PiButterflyLight className="text-[#137257] font-bold mr-2" />{item}</li>
+                  <li key={idx} className="flex items-center"><PiButterflyLight className="text-[#137257] font-bold mr-2" />{item}</li>
                 ))}
               </ul>
             </div>
@@ -95,9 +95,9 @@ export default function TourDetails() {
               <li key={idx} className="mb-10 ms-6">
                 {/* Circle icon */}
                 <span className="absolute flex items-center text-center justify-center w-6 h-6 bg-blue-100 rounded-full -start-3 ring-8 ring-white dark:ring-gray-900 dark:bg-blue-900">
-                 <PiButterflyLight size={'20'} className="text-[#137257] font-bold mr-2" />
-                    <path d="M20 4a2 2 0 0 0-2-2h-2V1a1 1 0 0 0-2 0v1h-3V1a1 1 0 0 0-2 0v1H6V1a1 1 0 0 0-2 0v1H2a2 2 0 0 0-2 2v2h20V4ZM0 18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8H0v10Zm5-8h10a1 1 0 0 1 0 2H5a1 1 0 0 1 0-2Z" />
-                  
+                  <PiButterflyLight size={'20'} className="text-[#137257] font-bold mr-2" />
+                  <path d="M20 4a2 2 0 0 0-2-2h-2V1a1 1 0 0 0-2 0v1h-3V1a1 1 0 0 0-2 0v1H6V1a1 1 0 0 0-2 0v1H2a2 2 0 0 0-2 2v2h20V4ZM0 18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8H0v10Zm5-8h10a1 1 0 0 1 0 2H5a1 1 0 0 1 0-2Z" />
+
                 </span>
 
                 {/* Day + Activity */}
@@ -141,19 +141,30 @@ export default function TourDetails() {
           {tour.reviews && tour.reviews.length > 0 && (
             <div className="mb-6">
               <h2 className="text-2xl font-bold mb-3">Reviews</h2>
-              <div className="space-y-4">
+              <ol className="border border-gray-100 rounded-lg bg-gray-50 divide-y divide-gray-200">
                 {tour.reviews.map((rev, idx) => (
-                  <div key={idx} className="border p-4 rounded-lg bg-gray-50">
-                    <div className="flex items-center mb-1">
-                      {renderStars(rev.rating)}
-                      <span className="ml-2 font-semibold">{rev.name}</span>
+                  <li key={idx} className="p-4 flex items-start gap-4 hover:bg-gray-100 transition">
+                    {/* User Icon */}
+                    <div className="flex-shrink-0">
+                      <div className="w-12 h-12 rounded-full bg-[#137257] flex items-center justify-center text-white font-bold text-lg">
+                        {rev.name ? rev.name.charAt(0).toUpperCase() : "U"}
+                      </div>
                     </div>
-                    <p className="text-gray-700">{rev.text}</p>
-                  </div>
+
+                    {/* Review Content */}
+                    <div className="flex-1 text-gray-600">
+                      <div className="flex items-center gap-2">
+                        <span className="font-semibold text-gray-900">{rev.name}</span>
+                        <span className="flex">{renderStars(rev.rating)}</span>
+                      </div>
+                      <p className="text-sm mt-1">{rev.text}</p>
+                    </div>
+                  </li>
                 ))}
-              </div>
+              </ol>
             </div>
           )}
+
         </div>
       </div>
     </div>

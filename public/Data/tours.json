@@ -5,24 +5,60 @@
     "location": "Khulna, Bangladesh",
     "description": "Explore the largest mangrove forest in the world, home to the Royal Bengal Tiger and diverse wildlife.",
     "image": "/Images/8.jpg",
-    "gallery": ["/images/8.jpg", "/images/tour1-2.jpg", "/images/tour1-3.jpg"],
+    "gallery": [
+      "https://i.ibb.co.com/23jFvnpW/deer-3673017-1280.jpg",
+      "https://i.ibb.co.com/20Kwn7Gx/cone-roots-1226567-1280.jpg",
+      "https://i.ibb.co.com/QFT1p84J/sundarban-4048272-1280.jpg"
+    ],
     "price": 12000,
     "duration": "3 Days 2 Nights",
-    "about": "The Sundarbans is one of the most exotic destinations in Bangladesh, famous for its mangrove forests, diverse wildlife, and the Royal Bengal Tiger.",
+    "about": "The Sundarbans is one of the most exotic destinations in Bangladesh, famous for its mangrove forests, diverse wildlife, and the Royal Bengal Tiger. A UNESCO World Heritage Site, this vast forest covers rivers, canals, and islands teeming with wildlife such as deer, crocodiles, monkeys, and countless bird species. The silence of the deep mangrove combined with the thrill of spotting wild animals makes this an unforgettable experience. Boat safaris allow you to venture deep into the forest while enjoying the tranquil beauty of nature.",
     "rating": 4.8,
     "reviewsCount": 154,
     "reviews": [
-      {"name": "Ayesha Rahman", "rating": 5, "text": "An unforgettable experience! The boat ride through the mangrove canals was breathtaking."},
-      {"name": "Tanvir Hasan", "rating": 4, "text": "Very well organized trip. Food and accommodation were good. Wish we had more time for birdwatching."},
-      {"name": "Mehedi Alam", "rating": 5, "text": "A must-visit for nature lovers. The silence of the forest and spotting wildlife felt surreal."}
+      {
+        "name": "Ayesha Rahman",
+        "rating": 5,
+        "text": "An unforgettable experience! The boat ride through the mangrove canals was breathtaking."
+      },
+      {
+        "name": "Tanvir Hasan",
+        "rating": 4,
+        "text": "Very well organized trip. Food and accommodation were good. Wish we had more time for birdwatching."
+      },
+      {
+        "name": "Mehedi Alam",
+        "rating": 5,
+        "text": "A must-visit for nature lovers. The silence of the forest and spotting wildlife felt surreal."
+      }
     ],
-    "included": ["Accommodation in boat & eco-resorts", "All meals", "Boat safari with local guide", "Entry permits & forest fees"],
-    "notIncluded": ["Personal expenses", "Travel insurance", "Tips for guides"],
+    "included": [
+      "Accommodation in boat & eco-resorts",
+      "All meals",
+      "Boat safari with local guide",
+      "Entry permits & forest fees"
+    ],
+    "notIncluded": [
+      "Personal expenses",
+      "Travel insurance",
+      "Tips for guides"
+    ],
     "tourPlan": [
-      {"day": "Day 1", "activity": "Depart from Khulna, board the boat, and start the journey through rivers and canals. Sunset view in Sundarbans."},
-      {"day": "Day 2", "activity": "Full-day forest exploration, wildlife spotting, and visit to Kotka & Kochikhali wildlife sanctuaries."},
-      {"day": "Day 3", "activity": "Morning boat ride, birdwatching, return journey to Khulna after breakfast."}
-    ]
+      {
+        "day": "Day 1",
+        "activity": "Depart from Khulna, board the boat, and begin the journey through rivers and canals. Enjoy a mesmerizing sunset in the Sundarbans before dinner onboard."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Full-day forest exploration including a boat safari to Kotka & Kochikhali wildlife sanctuaries. Spot deer, monkeys, birds, and maybe even a Royal Bengal Tiger."
+      },
+      {
+        "day": "Day 3",
+        "activity": "Early morning boat ride for birdwatching. After breakfast, return to Khulna with unforgettable memories of the forest."
+      }
+    ],
+    "category": "popular",
+    "date": "2025-10-15"
   },
   {
     "id": 2,
@@ -30,22 +66,51 @@
     "location": "Cox’s Bazar, Bangladesh",
     "description": "A coral island famous for crystal-clear waters, sandy beaches, and breathtaking sunsets.",
     "image": "/Images/6.jpg",
-    "gallery": ["/images/6.jpg", "/images/tour2-2.jpg", "/images/tour2-3.jpg"],
+    "gallery": [
+      "https://i.ibb.co.com/9HXhZ3ts/saint-martin-5122126-1280.jpg",
+      "https://i.ibb.co.com/fdpCBFp6/sky-4117138-1280.jpg",
+      "https://i.ibb.co.com/9kyTzxKX/beach-1236581-1280.jpg"
+    ],
     "price": 8000,
     "duration": "2 Days 1 Night",
-    "about": "Saint Martin’s Island is a serene getaway known for its pristine coral beaches, clear waters, and peaceful environment. Perfect for relaxing and exploring marine life.",
+    "about": "Saint Martin’s Island is the only coral island in Bangladesh and a perfect tropical getaway. Known for its turquoise waters, white sandy beaches, and spectacular sunsets, it’s ideal for swimming, snorkeling, and relaxation. Fresh seafood and coconut water are local specialties, while the quiet nights under the starlit sky offer unmatched tranquility. It is the ultimate retreat for travelers looking to escape the busy city life.",
     "rating": 5,
     "reviewsCount": 98,
     "reviews": [
-      {"name": "Nusrat Jahan", "rating": 5, "text": "Beautiful island! Loved the clear water and peaceful environment."},
-      {"name": "Shafiqur Rahman", "rating": 4, "text": "Great place for a weekend escape. Crowds can be a little high during peak season."}
+      {
+        "name": "Nusrat Jahan",
+        "rating": 5,
+        "text": "Beautiful island! Loved the clear water and peaceful environment."
+      },
+      {
+        "name": "Shafiqur Rahman",
+        "rating": 4,
+        "text": "Great place for a weekend escape. Crowds can be a little high during peak season."
+      }
     ],
-    "included": ["Boat ride to island", "Accommodation", "Breakfast", "Island tour guide"],
-    "notIncluded": ["Lunch & dinner", "Snorkeling equipment", "Personal expenses"],
+    "included": [
+      "Boat ride to island",
+      "Accommodation",
+      "Breakfast",
+      "Island tour guide"
+    ],
+    "notIncluded": [
+      "Lunch & dinner",
+      "Snorkeling equipment",
+      "Personal expenses"
+    ],
     "tourPlan": [
-      {"day": "Day 1", "activity": "Travel to Cox’s Bazar, boat to Saint Martin’s Island, sunset walk on beach."},
-      {"day": "Day 2", "activity": "Coral beach exploration, swimming, return to mainland after breakfast."}
-    ]
+      {
+        "day": "Day 1",
+        "activity": "Depart from Cox’s Bazar by boat, arrive at Saint Martin’s Island, check-in to accommodation, and enjoy a sunset walk by the beach."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Morning coral beach exploration and swimming. After breakfast, return to mainland by boat."
+      }
+    ],
+    "category": "popular",
+    "date": "2025-12-25"
   },
   {
     "id": 3,
@@ -53,46 +118,109 @@
     "location": "Cox’s Bazar, Bangladesh",
     "description": "The longest unbroken sandy sea beach in the world, perfect for relaxation and adventure.",
     "image": "/Images/9.jpg",
-    "gallery": ["/images/9.jpg", "/images/tour3-2.jpg", "/images/tour3-3.jpg"],
+    "gallery": [
+      "https://i.ibb.co.com/NGGCSYS/sea-4102982-1280.jpg",
+      "https://i.ibb.co.com/Kx7NH60b/coxs-bazar-2900145-1280.jpg",
+      "https://i.ibb.co.com/rGw6bFfS/beach-6292382-1280.jpg"
+    ],
     "price": 5000,
     "duration": "2 Days 1 Night",
-    "about": "Cox’s Bazar offers miles of sandy beaches, water sports, and a lively market scene. Ideal for beach lovers and adventure seekers.",
+    "about": "Cox’s Bazar, stretching over 120 km, is the world’s longest unbroken sandy beach. It’s a favorite spot for relaxation, adventure, and seafood lovers. From beach sports to vibrant seaside markets, this destination has something for everyone. Visitors can enjoy the golden sunset over the Bay of Bengal and stroll along the bustling beachside full of local snacks and souvenirs.",
     "rating": 4.6,
     "reviewsCount": 120,
     "reviews": [
-      {"name": "Farhana Akter", "rating": 5, "text": "Loved the long sandy beach and the sunset views. Perfect weekend getaway."},
-      {"name": "Rashidul Islam", "rating": 4, "text": "Beach is amazing. Could improve facilities near shore."}
+      {
+        "name": "Farhana Akter",
+        "rating": 5,
+        "text": "Loved the long sandy beach and the sunset views. Perfect weekend getaway."
+      },
+      {
+        "name": "Rashidul Islam",
+        "rating": 4,
+        "text": "Beach is amazing. Could improve facilities near shore."
+      }
     ],
-    "included": ["Accommodation", "Breakfast", "Beach activities guidance"],
-    "notIncluded": ["Lunch & dinner", "Transport to beach", "Water sports fees"],
+    "included": [
+      "Accommodation",
+      "Breakfast",
+      "Beach activities guidance"
+    ],
+    "notIncluded": [
+      "Lunch & dinner",
+      "Transport to beach",
+      "Water sports fees"
+    ],
     "tourPlan": [
-      {"day": "Day 1", "activity": "Arrival at Cox’s Bazar, hotel check-in, evening beach walk."},
-      {"day": "Day 2", "activity": "Morning beach activities, souvenir shopping, return home."}
-    ]
+      {
+        "day": "Day 1",
+        "activity": "Arrive at Cox’s Bazar, check-in to your hotel, and enjoy an evening walk along the sea beach."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Morning water activities, souvenir shopping at local market, and return journey."
+      }
+    ],
+    "category": "popular",
+    "declaringSoon": true
   },
   {
     "id": 4,
     "title": "Rangamati Hill Tracts",
     "location": "Chattogram, Bangladesh",
-    "description": "Experience hill views, Kaptai Lake boat rides, and indigenous tribal culture.",
+    "description": "Rangamati Hill Tracts is a picturesque destination with lush hills, serene lakes, and tribal culture.",
     "image": "/Images/4.jpg",
-    "gallery": ["/images/tour4-1.jpg", "/images/tour4-2.jpg", "/images/tour4-3.jpg"],
+    "gallery": [
+      "/images/tour4-1.jpg",
+      "/images/tour4-2.jpg",
+      "/images/tour4-3.jpg"
+    ],
     "price": 9500,
     "duration": "3 Days 2 Nights",
-    "about": "Rangamati Hill Tracts is a picturesque destination with lush hills, serene lakes, and tribal culture. Perfect for nature and photography enthusiasts.",
+    "about": "Rangamati Hill Tracts is one of the most stunning travel destinations in Bangladesh, surrounded by green hills, crystal-clear lakes, and tribal villages. The calm waters of Kaptai Lake make it a perfect spot for boat cruises, photography, and peaceful relaxation. Visitors also get a chance to experience the unique indigenous culture, colorful handicrafts, and traditional cuisine. With scenic landscapes, hanging bridges, and breathtaking sunrises over the hills, Rangamati is ideal for nature lovers, photographers, and cultural explorers alike.",
     "rating": 5,
     "reviewsCount": 112,
     "reviews": [
-      {"name": "Sadia Ahmed", "rating": 5, "text": "Beautiful hills and the lake cruise was amazing. Loved the local culture."},
-      {"name": "Arif Hossain", "rating": 4, "text": "Great scenic place. Roads are a bit bumpy but worth the trip."}
+      {
+        "name": "Sadia Ahmed",
+        "rating": 5,
+        "text": "Beautiful hills and the lake cruise was amazing. Loved the local culture."
+      },
+      {
+        "name": "Arif Hossain",
+        "rating": 4,
+        "text": "Great scenic place. Roads are a bit bumpy but worth the trip."
+      }
     ],
-    "included": ["Accommodation", "Breakfast & Dinner", "Boat ride at Kaptai Lake", "Local guide"],
-    "notIncluded": ["Lunch", "Souvenirs", "Personal expenses"],
+    "included": [
+      "Accommodation",
+      "Breakfast & Dinner",
+      "Boat ride at Kaptai Lake",
+      "Local guide",
+      "Transportation from Dhaka/Chattogram",
+      "Tribal village entry fees"
+    ],
+    "notIncluded": [
+      "Lunch",
+      "Souvenirs",
+      "Personal expenses",
+      "Tips to guides/drivers"
+    ],
     "tourPlan": [
-      {"day": "Day 1", "activity": "Arrival, hotel check-in, visit local market."},
-      {"day": "Day 2", "activity": "Kaptai Lake boat ride, tribal village visit, photography."},
-      {"day": "Day 3", "activity": "Morning walk, return journey."}
-    ]
+      {
+        "day": "Day 1",
+        "activity": "Arrival in Rangamati, hotel check-in, and a welcome drink. Afternoon visit to the Hanging Bridge, the symbol of Rangamati. Explore the local tribal handicraft market for souvenirs. Evening cultural walk along the lakeside. Dinner with traditional tribal cuisine. Overnight stay at the hotel."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Breakfast at the hotel. Morning scenic boat cruise on Kaptai Lake with stops at islands and tribal villages. Visit Shuvolong Waterfall and enjoy photography. Lunch at a lakeside restaurant. Afternoon cultural exchange with Chakma and Marma tribes, learning about their lifestyle and traditions. Evening tea break by the lakeside, followed by free time for shopping bamboo and handmade crafts. Dinner and campfire experience under the stars. Overnight stay at the hotel."
+      },
+      {
+        "day": "Day 3",
+        "activity": "Early morning walk for sunrise view and photography by the lake. Breakfast at the hotel. Visit Rajban Bihar Buddhist Temple for a peaceful spiritual experience. Short trek to a nearby hill viewpoint for panoramic views of Rangamati. Lunch at a local restaurant. Free time for last-minute shopping before hotel check-out. Return journey towards Dhaka/Chattogram in the afternoon."
+      }
+    ],
+    "date": "2025-09-15",
+    "category": "popular"
   },
   {
     "id": 5,
@@ -100,147 +228,428 @@
     "location": "Bandarban, Bangladesh",
     "description": "A serene hill station above the clouds with breathtaking sunrise and sunset views.",
     "image": "/Images/5.jpg",
-    "gallery": ["https://i.ibb.co.com/bj3jzPGN/field-3379250-1280.jpg", "https://i.ibb.co.com/TxhWLwsG/landscape-8592826-1280.jpg", "https://i.ibb.co.com/R4sJRJSM/tuscany-3364498-1280.jpg"],
+    "gallery": [
+      "https://i.ibb.co.com/bj3jzPGN/field-3379250-1280.jpg",
+      "https://i.ibb.co.com/TxhWLwsG/landscape-8592826-1280.jpg",
+      "https://i.ibb.co.com/R4sJRJSM/tuscany-3364498-1280.jpg"
+    ],
     "price": 10000,
     "duration": "3 Days 2 Nights",
-   "about": "Nilgiri Hills offers a peaceful escape with misty mountains, breathtaking sunrise and sunset views, and cozy hill cottages. Located about 2,200 feet above sea level in the Bandarban district, it is one of the highest peaks in Bangladesh. The cool breeze, rolling green hills, and sea of floating clouds create a magical atmosphere that attracts travelers year-round. At dawn, the golden rays of the sun slowly light up the horizon, while evenings offer a spectacular view of the sky painted in orange and purple. Visitors can relax in cottages run by the army, taste local tribal food, and explore nearby villages for an authentic cultural experience. Nilgiri is also a paradise for photographers, trekkers, and anyone seeking serenity away from the chaos of city life. Whether you are sipping tea on a cottage balcony, walking along the misty paths, or simply enjoying the silence of nature, Nilgiri promises an unforgettable memory of peace and beauty.",
+    "about": "Nilgiri Hills offers a peaceful escape with misty mountains, breathtaking sunrise and sunset views, and cozy hill cottages. Located about 2,200 feet above sea level in the Bandarban district, it is one of the highest peaks in Bangladesh. The cool breeze, rolling green hills, and sea of floating clouds create a magical atmosphere that attracts travelers year-round. At dawn, the golden rays of the sun slowly light up the horizon, while evenings offer a spectacular view of the sky painted in orange and purple. Visitors can relax in cottages run by the army, taste local tribal food, and explore nearby villages for an authentic cultural experience. Nilgiri is also a paradise for photographers, trekkers, and anyone seeking serenity away from the chaos of city life. Whether you are sipping tea on a cottage balcony, walking along the misty paths, or simply enjoying the silence of nature, Nilgiri promises an unforgettable memory of peace and beauty.",
     "rating": 4.8,
     "reviewsCount": 98,
     "reviews": [
-      {"name": "Mahbuba Khatun", "rating": 5, "text": "Stunning sunrise view from Nilgiri Hills. Loved every moment."},
-      {"name": "Imran Sarker", "rating": 4, "text": "Beautiful hills, peaceful place. Roads are a bit rough though."}
+      {
+        "name": "Mahbuba Khatun",
+        "rating": 5,
+        "text": "Stunning sunrise view from Nilgiri Hills. Loved every moment."
+      },
+      {
+        "name": "Imran Sarker",
+        "rating": 4,
+        "text": "Beautiful hills, peaceful place. Roads are a bit rough though."
+      }
     ],
-    "included": ["Accommodation", "Breakfast & Dinner", "Local guide", "Hill trekking"],
-    "notIncluded": ["Lunch", "Transport to hill", "Personal expenses"],
+    "included": [
+      "Accommodation",
+      "Breakfast & Dinner",
+      "Local guide",
+      "Hill trekking"
+    ],
+    "notIncluded": [
+      "Lunch",
+      "Transport to hill",
+      "Personal expenses"
+    ],
     "tourPlan": [
-  {
-    "day": "Day 1",
-    "activity": "Arrive in Bandarban by private car or local transport. Upon arrival, transfer to your scenic hilltop resort or cottage in Nilgiri. After a warm welcome and check-in, relax on your balcony overlooking the rolling green mountains. In the late afternoon, take a gentle walk around the cottage area to soak in the fresh air and natural surroundings. As the evening falls, enjoy a mesmerizing view of the sun slowly disappearing behind the distant hills while sipping hot tea or coffee. At night, enjoy a quiet dinner with traditional Bengali and tribal dishes, then rest under a sky full of stars."
-  },
-  {
-    "day": "Day 2",
-    "activity": "Wake up before dawn to witness the magical sunrise where the first rays of sunlight paint the hills golden and clouds float beneath your feet like a sea of mist. After breakfast, embark on a guided trek through winding hill trails, discovering unique flora, chirping birds, and tribal villages along the way. Learn about the lifestyle of the indigenous people and enjoy their hospitality. Return to the cottage for lunch and some rest. In the afternoon, capture stunning photographs from different viewpoints of Nilgiri. As the sun begins to set, watch the hills slowly glow in shades of orange and red. In the evening, gather around a bonfire with music and storytelling, and end the night with a hearty dinner."
-  },
-  {
-    "day": "Day 3",
-    "activity": "Begin your morning with a refreshing walk through the misty hill tracks and breathe in the crisp mountain air. After breakfast, spend some time shopping for local handicrafts or handmade bamboo items from the tribal community. Take your final photos of the breathtaking views before checking out from your hotel. Depart Bandarban by late morning or early afternoon with unforgettable memories of the Nilgiri Hills."
-  }
-]
-
+      {
+        "day": "Day 1",
+        "activity": "Arrive in Bandarban by private car or local transport. Upon arrival, transfer to your scenic hilltop resort or cottage in Nilgiri. After a warm welcome and check-in, relax on your balcony overlooking the rolling green mountains. In the late afternoon, take a gentle walk around the cottage area to soak in the fresh air and natural surroundings. As the evening falls, enjoy a mesmerizing view of the sun slowly disappearing behind the distant hills while sipping hot tea or coffee. At night, enjoy a quiet dinner with traditional Bengali and tribal dishes, then rest under a sky full of stars."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Wake up before dawn to witness the magical sunrise where the first rays of sunlight paint the hills golden and clouds float beneath your feet like a sea of mist. After breakfast, embark on a guided trek through winding hill trails, discovering unique flora, chirping birds, and tribal villages along the way. Learn about the lifestyle of the indigenous people and enjoy their hospitality. Return to the cottage for lunch and some rest. In the afternoon, capture stunning photographs from different viewpoints of Nilgiri. As the sun begins to set, watch the hills slowly glow in shades of orange and red. In the evening, gather around a bonfire with music and storytelling, and end the night with a hearty dinner."
+      },
+      {
+        "day": "Day 3",
+        "activity": "Begin your morning with a refreshing walk through the misty hill tracks and breathe in the crisp mountain air. After breakfast, spend some time shopping for local handicrafts or handmade bamboo items from the tribal community. Take your final photos of the breathtaking views before checking out from your hotel. Depart Bandarban by late morning or early afternoon with unforgettable memories of the Nilgiri Hills."
+      }
+    ],
+    "date": "2025-09-15",
+    "category": "popular"
   },
   {
     "id": 6,
     "title": "Jaflong & Tea Gardens",
     "location": "Sylhet, Bangladesh",
-    "description": "Known as the ‘Daughter of Nature’, Jaflong offers tea gardens, waterfalls, and river beauty.",
+    "description": "Known as the ‘Daughter of Nature’, Jaflong is a scenic paradise with rolling tea gardens, sparkling waterfalls, and the tranquil flow of the Dawki & Sari rivers.",
     "image": "/images/tour6.jpg",
-    "gallery": ["/images/tour6-1.jpg", "/images/tour6-2.jpg", "/images/tour6-3.jpg"],
+    "gallery": [
+      "/images/tour6-1.jpg",
+      "/images/tour6-2.jpg",
+      "/images/tour6-3.jpg"
+    ],
     "price": 7000,
     "duration": "2 Days 1 Night",
-    "about": "Jaflong is famous for its rolling tea gardens, sparkling waterfalls, and scenic river views. Ideal for nature lovers and photographers.",
+    "about": "Jaflong is famous for its lush tea gardens, waterfalls, river views, and indigenous Khasi culture. Perfect for those seeking peace, natural beauty, and photography opportunities. The region is rich in Khasi tribal culture and offers stunning landscapes for photography, trekking, and nature exploration.",
     "rating": 4.7,
     "reviewsCount": 87,
     "reviews": [
-      {"name": "Tahsin Reza", "rating": 5, "text": "Beautiful rivers and tea gardens. A peaceful retreat."},
-      {"name": "Sumaiya Akter", "rating": 4, "text": "Loved the waterfalls. Crowds during weekend though."}
+      {
+        "name": "Tahsin Reza",
+        "rating": 5,
+        "text": "Beautiful rivers and tea gardens. A peaceful retreat."
+      },
+      {
+        "name": "Sumaiya Akter",
+        "rating": 4,
+        "text": "Loved the waterfalls. Crowds during weekend though."
+      }
     ],
-    "included": ["Accommodation", "Breakfast", "Tea garden tour", "Local transport"],
-    "notIncluded": ["Lunch & Dinner", "Personal expenses", "Entrance fees for waterfalls"],
+    "included": [
+      "Accommodation",
+      "Breakfast",
+      "Tea garden tour",
+      "Local transport"
+    ],
+    "notIncluded": [
+      "Lunch & Dinner",
+      "Personal expenses",
+      "Entrance fees for waterfalls"
+    ],
     "tourPlan": [
-      {"day": "Day 1", "activity": "Arrive Sylhet, travel to Jaflong, enjoy river & hills."},
-      {"day": "Day 2", "activity": "Visit tea gardens, waterfalls, return to city."}
-    ]
+      {
+        "day": "Day 1",
+        "activity": "Arrive in Sylhet early morning. Drive to Jaflong, enjoying scenic views of rolling hills. Check in at a riverside guesthouse. Afternoon visit to the Dawki River area and enjoy photography and river views. Explore the stone collection activities at Jaflong. Evening tea break by the riverside, capturing the sunset over hills. Dinner at the guesthouse with local cuisine. Overnight stay."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Morning breakfast, then visit the surrounding tea gardens of Sylhet. Explore a local waterfall and take a refreshing dip if permitted. Learn about tea picking and traditional Khasi village life. Lunch at a local restaurant. Depart back to Sylhet city with a stop for souvenir shopping. End of tour."
+      }
+    ],
+    "date": "2025-10-05",
+    "category": "popular"
   },
   {
     "id": 7,
     "title": "Srimangal Tea Capital",
     "location": "Sylhet, Bangladesh",
-    "description": "The land of two leaves and a bud, enjoy lush tea gardens and the Lawachara rainforest.",
+    "description": "Srimangal, the land of two leaves and a bud, is famous for lush tea gardens, rolling hills, and the dense Lawachara rainforest.",
     "image": "/images/tour7.jpg",
-    "gallery": ["/images/tour7-1.jpg", "/images/tour7-2.jpg", "/images/tour7-3.jpg"],
+    "gallery": [
+      "/images/tour7-1.jpg",
+      "/images/tour7-2.jpg",
+      "/images/tour7-3.jpg"
+    ],
     "price": 6500,
     "duration": "2 Days 1 Night",
-    "about": "Srimangal is renowned for its vast tea estates, serene landscapes, and the biodiversity of Lawachara National Park.",
+    "about": "Srimangal is renowned for its vast tea estates, scenic landscapes, and rich biodiversity of Lawachara National Park.This serene destination offers nature walks, birdwatching, and an immersive experience into local tribal culture. Ideal for photographers, nature lovers, and those seeking a peaceful getaway. Explore winding forest trails, enjoy tea tasting, and witness the tranquil beauty of northeastern Bangladesh.",
     "rating": 4.6,
     "reviewsCount": 90,
     "reviews": [
-      {"name": "Nafisa Chowdhury", "rating": 5, "text": "Amazing tea gardens and forest trails. Very relaxing."},
-      {"name": "Kamal Hossain", "rating": 4, "text": "Beautiful green scenery, though weather was humid."}
+      {
+        "name": "Nafisa Chowdhury",
+        "rating": 5,
+        "text": "Amazing tea gardens and forest trails. Very relaxing."
+      },
+      {
+        "name": "Kamal Hossain",
+        "rating": 4,
+        "text": "Beautiful green scenery, though weather was humid."
+      }
     ],
-    "included": ["Accommodation", "Breakfast", "Tea garden visit", "Lawachara forest tour"],
-    "notIncluded": ["Lunch & Dinner", "Personal expenses", "Transport to Srimangal"],
+    "included": [
+      "Accommodation",
+      "Breakfast",
+      "Tea garden visit",
+      "Lawachara forest tour"
+    ],
+    "notIncluded": [
+      "Lunch & Dinner",
+      "Personal expenses",
+      "Transport to Srimangal"
+    ],
     "tourPlan": [
-      {"day": "Day 1", "activity": "Arrival at Srimangal, check-in, visit tea gardens."},
-      {"day": "Day 2", "activity": "Lawachara rainforest tour, morning birdwatching, departure."}
-    ]
+      {
+        "day": "Day 1",
+        "activity": "Arrive at Srimangal in the morning. Check-in at your hotel or guesthouse. Begin the day with a guided tour of the tea gardens, learning about tea cultivation and production. Enjoy photography of the lush greenery and scenic views. In the afternoon, visit a local tribal village and interact with residents to experience their culture. Evening at leisure with optional local cuisine for dinner. Overnight stay."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Early morning birdwatching and photography in the Lawachara rainforest. After breakfast, enjoy a guided forest trek exploring the rich flora and fauna. Visit the national park information center and learn about conservation efforts. Return to hotel, check-out, and depart back to Sylhet city or onward destination with memorable experiences."
+      }
+    ],
+    "date": "2025-10-12",
+    "category": "Holiday"
   },
   {
     "id": 8,
     "title": "Ratargul Swamp Forest",
     "location": "Sylhet, Bangladesh",
-    "description": "A freshwater swamp forest known as the Amazon of Bangladesh.",
+    "description": "Ratargul is one of the few freshwater swamp forests in Bangladesh, often called the 'Amazon of Bangladesh'.",
     "image": "/Images/Banner4.jpg",
-    "gallery": ["/images/tour8-1.jpg", "/images/tour8-2.jpg", "/images/tour8-3.jpg"],
+    "gallery": [
+      "/images/tour8-1.jpg",
+      "/images/tour8-2.jpg",
+      "/images/tour8-3.jpg"
+    ],
     "price": 7500,
     "duration": "2 Days 1 Night",
-    "about": "Ratargul is a unique swamp forest offering boat rides through water-filled forests, perfect for nature and photography lovers.",
+    "about": "Ratargul Swamp Forest is a rare ecosystem that remains submerged for much of the year. It offers a serene boat ride through dense green forests with water channels teeming with wildlife. Ideal for nature lovers, photographers, and adventure seekers. Visitors can enjoy peaceful boat rides along water channels, spot migratory birds, and capture stunning photographs of the lush green canopy and reflections on the water. This unique experience provides a glimpse into the region's biodiversity and natural beauty.",
     "rating": 4.7,
     "reviewsCount": 76,
     "reviews": [
-      {"name": "Arifa Nahar", "rating": 5, "text": "Magical swamp forest! The boat tour was peaceful and scenic."},
-      {"name": "Shahin Mia", "rating": 4, "text": "Beautiful forest, small boat was a bit shaky but manageable."}
+      {
+        "name": "Arifa Nahar",
+        "rating": 5,
+        "text": "Magical swamp forest! The boat tour was peaceful and scenic."
+      },
+      {
+        "name": "Shahin Mia",
+        "rating": 4,
+        "text": "Beautiful forest, small boat was a bit shaky but manageable."
+      }
     ],
-    "included": ["Accommodation", "Breakfast", "Boat ride", "Local guide"],
-    "notIncluded": ["Lunch & Dinner", "Personal expenses", "Transportation"],
+    "included": [
+      "Accommodation",
+      "Breakfast",
+      "Boat ride",
+      "Local guide"
+    ],
+    "notIncluded": [
+      "Lunch & Dinner",
+      "Personal expenses",
+      "Transportation"
+    ],
     "tourPlan": [
-      {"day": "Day 1", "activity": "Arrive Sylhet, travel to Ratargul, evening boat ride."},
-      {"day": "Day 2", "activity": "Morning swamp forest tour, return to Sylhet."}
-    ]
+      {
+        "day": "Day 1",
+        "activity": "Arrive in Sylhet early morning. Travel to Ratargul Swamp Forest by road. Check-in at a local guesthouse. In the afternoon, embark on a guided boat ride through the swamp forest, exploring the water-filled channels surrounded by dense green trees. Spot wildlife including birds, fish, and other swamp inhabitants. Enjoy the peaceful ambiance as the sun sets, reflecting off the water surface. Return to guesthouse for dinner and overnight stay."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Wake up early for a morning boat ride to witness the forest at sunrise. Enjoy birdwatching and photography of the misty swamp. After breakfast, visit nearby tea gardens or local villages for cultural immersion. Check out from guesthouse and return to Sylhet city by afternoon with memorable experiences of the swamp forest."
+      }
+    ],
+    "date": "2025-11-05",
+    "category": "Holiday"
   },
   {
-  "id": 9,
-  "title": "Nilgiri Sunrise Trek",
-  "location": "Bandarban",
-  "description": "Experience the stunning sunrise above the clouds, surrounded by lush green hills and valleys.",
-  "image": "/Images/11.jpg",
-  "price": 10500,
-  "duration": "3 Days 2 Nights",
-  "about": "This trek takes you through serene hills, tea gardens, and peaceful villages, perfect for nature lovers and photography enthusiasts.",
-  "rating": 4.8,
-  "reviewsCount": 12,
-  "reviews": [
-    {
-      "name": "Rahim Uddin",
-      "rating": 5,
-      "text": "Absolutely breathtaking sunrise! Highly recommended for adventure seekers."
-    },
-    {
-      "name": "Sumaiya Akter",
-      "rating": 4,
-      "text": "Beautiful trek, though a bit challenging, but the view was totally worth it."
-    }
-  ],
-  "included": ["Accommodation", "Breakfast", "Guided trek", "Local transportation"],
-  "notIncluded": ["Lunch & Dinner", "Personal expenses", "Travel insurance"],
-  "tourPlan": [
-    {
-      "day": "Day 1",
-      "activity": "Arrive Bandarban, check-in to hotel, evening leisure."
-    },
-    {
-      "day": "Day 2",
-      "activity": "Early morning trek to Nilgiri peak, enjoy sunrise, return to hotel."
-    },
-    {
-      "day": "Day 3",
-      "activity": "Local sightseeing and departure."
-    }
-  ],
-  "gallery": [
-    "/images/nilgiri_sunrise1.jpg",
-    "/images/nilgiri_sunrise2.jpg",
-    "/images/nilgiri_sunrise3.jpg"
-  ]
-}
-
+    "id": 9,
+    "title": "Nilgiri Sunrise Trek",
+    "location": "Bandarban, Bangladesh",
+    "description": "A perfect trek for nature lovers, photographers, and adventure seekers looking for serenity and breathtaking views.",
+    "image": "/Images/11.jpg",
+    "gallery": [
+      "/images/nilgiri_sunrise1.jpg",
+      "/images/nilgiri_sunrise2.jpg",
+      "/images/nilgiri_sunrise3.jpg"
+    ],
+    "price": 10500,
+    "duration": "3 Days 2 Nights",
+    "about": "Nilgiri Sunrise Trek offers a journey through serene hills and picturesque villages in Bandarban. Witness the mesmerizing sunrise above clouds from the peak, explore local tribal culture, enjoy walks through tea gardens, and capture unforgettable photographs. This trek is designed for those who seek adventure and peaceful connection with nature.Experience the stunning sunrise above the clouds on Nilgiri Hill, surrounded by lush green hills, tea gardens, and scenic valleys.",
+    "rating": 4.8,
+    "reviewsCount": 12,
+    "reviews": [
+      {
+        "name": "Rahim Uddin",
+        "rating": 5,
+        "text": "Absolutely breathtaking sunrise! Highly recommended for adventure seekers."
+      },
+      {
+        "name": "Sumaiya Akter",
+        "rating": 4,
+        "text": "Beautiful trek, though a bit challenging, but the view was totally worth it."
+      }
+    ],
+    "included": [
+      "Accommodation",
+      "Breakfast",
+      "Guided trek",
+      "Local transportation"
+    ],
+    "notIncluded": [
+      "Lunch & Dinner",
+      "Personal expenses",
+      "Travel insurance"
+    ],
+    "tourPlan": [
+      {
+        "day": "Day 1",
+        "activity": "Arrive in Bandarban by private car or local transport. Check-in at hotel or guesthouse. Spend the evening at leisure, exploring the local surroundings, enjoying tea or snacks, and preparing for the early morning trek. Dinner at the hotel and overnight stay."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Wake up before dawn and start the guided trek to Nilgiri peak. Witness the first rays of the sun painting the hills and valleys in golden hues. Spend time photographing the breathtaking sunrise above the clouds. Return to the hotel for breakfast. Afternoon trek to nearby tribal villages, interacting with locals and experiencing their culture. Evening at leisure and overnight stay."
+      },
+      {
+        "day": "Day 3",
+        "activity": "Morning walk through the misty hill paths, visit local viewpoints, and enjoy the lush scenery. Check out from hotel after breakfast. Optionally, visit a nearby waterfall or market for souvenirs. Departure to Bandarban city with memories of an unforgettable trek."
+      }
+    ],
+    "date": "2025-12-10",
+    "category": "Holiday"
+  },
+  {
+    "id": 10,
+    "title": "Kuakata Sea Beach Escape",
+    "location": "Patuakhali, Bangladesh",
+    "description": "Kuakata, known as the 'Daughter of the Sea', offers panoramic views of both sunrise and sunset over the Bay of Bengal. ",
+    "image": "/images/kuakata1.jpg",
+    "gallery": [
+      "/images/kuakata1.jpg",
+      "/images/kuakata2.jpg",
+      "/images/kuakata3.jpg"
+    ],
+    "price": 8500,
+    "duration": "2 Days 1 Night",
+    "about": "Kuakata Sea Beach is one of the rare beaches in Bangladesh where you can enjoy both sunrise and sunset over the sea. Visitors can relax on the sandy beach, stroll along the shore, taste local seafood, and capture the stunning views. It's perfect for couples, families, and solo travelers seeking calm and beauty. Ideal for beach lovers and nature enthusiasts.",
+    "rating": 4.7,
+    "reviewsCount": 65,
+    "reviews": [
+      {
+        "name": "Sadia Rahman",
+        "rating": 5,
+        "text": "Amazing beach with both sunrise and sunset views. Very peaceful and clean."
+      },
+      {
+        "name": "Rafiq Hossain",
+        "rating": 4,
+        "text": "Lovely beach getaway, but it can get crowded on weekends."
+      }
+    ],
+    "included": [
+      "Accommodation",
+      "Breakfast",
+      "Beach visit",
+      "Local guide"
+    ],
+    "notIncluded": [
+      "Lunch & Dinner",
+      "Personal expenses",
+      "Transport to Kuakata"
+    ],
+    "tourPlan": [
+      {
+        "day": "Day 1",
+        "activity": "Travel from Dhaka to Kuakata by private car or bus. Check-in at hotel/guesthouse. Spend evening walking along the beach and enjoying the sunset."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Wake up early to watch the sunrise. Breakfast at hotel. Explore local market, enjoy beach activities, and depart for Dhaka by afternoon."
+      }
+    ],
+    "date": "2025-11-20",
+    "category": "Upcoming"
+  },
+  {
+    "id": 11,
+    "title": "Tea & Waterfalls Tour, Sylhet",
+    "location": "Sylhet, Bangladesh",
+    "description": "Discover the enchanting tea gardens, scenic waterfalls, and rolling hills of Sylhet. Ideal for photographers and nature lovers.",
+    "image": "/images/sylhet1.jpg",
+    "gallery": [
+      "/images/sylhet1.jpg",
+      "/images/sylhet2.jpg",
+      "/images/sylhet3.jpg"
+    ],
+    "price": 7200,
+    "duration": "2 Days 1 Night",
+    "about": "This tour takes you through the serene landscapes of Sylhet. Explore tea estates, enjoy the sound of waterfalls, and capture stunning photographs. Interact with local people and enjoy authentic Sylheti cuisine during your trip.",
+    "rating": 4.6,
+    "reviewsCount": 58,
+    "reviews": [
+      {
+        "name": "Nafisa Islam",
+        "rating": 5,
+        "text": "Beautiful landscapes and peaceful surroundings. Tea estates are a must-see."
+      },
+      {
+        "name": "Jahidul Karim",
+        "rating": 4,
+        "text": "Nice waterfalls, a bit crowded but still enjoyable."
+      }
+    ],
+    "included": [
+      "Accommodation",
+      "Breakfast",
+      "Tea garden visit",
+      "Waterfall visit",
+      "Local guide"
+    ],
+    "notIncluded": [
+      "Lunch & Dinner",
+      "Personal expenses",
+      "Transport to Sylhet"
+    ],
+    "tourPlan": [
+      {
+        "day": "Day 1",
+        "activity": "Arrival in Sylhet, check-in at hotel. Afternoon visit to nearby tea gardens. Evening at leisure and dinner at hotel."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Morning visit to waterfalls, explore local villages. Return to hotel for breakfast, then depart for Dhaka."
+      }
+    ],
+    "date": "2025-12-05",
+    "category": "Upcoming"
+  },
+  {
+    "id": 12,
+    "title": "Chittagong Hill Tracts Adventure",
+    "location": "Chattogram, Bangladesh",
+    "description": "Explore the scenic hills, rivers, and tribal culture of Chittagong Hill Tracts for an adventurous and cultural experience.",
+    "image": "/images/chattogram1.jpg",
+    "gallery": [
+      "/images/chattogram1.jpg",
+      "/images/chattogram2.jpg",
+      "/images/chattogram3.jpg"
+    ],
+    "price": 11000,
+    "duration": "3 Days 2 Nights",
+    "about": "Chittagong Hill Tracts is a paradise for adventure lovers. Trek through lush hills, interact with indigenous tribes, and enjoy boat rides along the rivers. A perfect mix of nature, culture, and adventure awaits travelers seeking an offbeat experience.",
+    "rating": 4.9,
+    "reviewsCount": 45,
+    "reviews": [
+      {
+        "name": "Marjan Hossain",
+        "rating": 5,
+        "text": "Amazing hills and river views. Tribal culture experience was unique and memorable."
+      },
+      {
+        "name": "Fahim Ahmed",
+        "rating": 4,
+        "text": "Great adventure, highly recommend for trekking enthusiasts."
+      }
+    ],
+    "included": [
+      "Accommodation",
+      "Breakfast & Dinner",
+      "Guided trekking",
+      "Boat ride",
+      "Local guide"
+    ],
+    "notIncluded": [
+      "Lunch",
+      "Personal expenses",
+      "Transport to Hill Tracts"
+    ],
+    "tourPlan": [
+      {
+        "day": "Day 1",
+        "activity": "Arrival in Chattogram, transfer to hill area, hotel check-in, and evening leisure. Explore nearby villages and rivers."
+      },
+      {
+        "day": "Day 2",
+        "activity": "Full day trekking through hills, visit tribal communities, enjoy panoramic views, and photography sessions."
+      },
+      {
+        "day": "Day 3",
+        "activity": "Morning river boat ride, breakfast at hotel, souvenir shopping, and departure to Chattogram city."
+      }
+    ],
+    "date": "Declaring Soon",
+    "category": "Upcoming"
+  }
 ]

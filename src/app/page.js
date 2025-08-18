@@ -1,6 +1,7 @@
 import Banner from "@/components/Banner";
 import HomeSection from "@/components/HomeSection";
-import ToursGrid from "@/components/ToursGrid";
+import HomeTours from "@/components/HomeTours";
+
 
 
 export default function Home() {
@@ -8,7 +9,7 @@ export default function Home() {
     <div className="">
    <Banner></Banner>
    <HomeSection></HomeSection>
-   <ToursGrid limit={6} showSearch={true} />
+   <HomeTours></HomeTours>
     </div>
   );
 }
