@@ -43,7 +43,7 @@ export default function App() {
           <div className="bg-[url('/Images/3.jpg')] bg-cover bg-center">
             <div className='w-[90%] lg:max-w-7xl mx-auto py-44 text-white'>
               <h1 className="text-2xl lg:text-6xl font-bold ">
-                Discover the Natural Beauty of Bangladesh
+                Discover the Beauty of Bangladesh
               </h1>
               <p className="mt-4 text-sm lg:text-xl max-w-2xl">
                 Bangladesh awaits you with its breathtaking natural beauty
