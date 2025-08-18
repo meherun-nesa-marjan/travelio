@@ -44,11 +44,11 @@ export default function App() {
       >
         <SwiperSlide>
           <div className="bg-[url('/Images/Boat.jpg')] bg-cover bg-center">
-            <div className='w-7xl mx-auto py-44 text-white'>
-              <h1 className="text-4xl md:text-6xl font-bold ">
+            <div className='max-w-7xl mx-auto py-44 text-white'>
+              <h1 className="text-2xl lg:text-6xl  font-bold ">
                 Discover the Land of Rivers
               </h1>
-              <p className="mt-4 text-lg md:text-xl max-w-2xl">
+              <p className="mt-4 text-sm lg:text-xl max-w-2xl">
                 Sail across the Padma, Jamuna, and Meghna <br></br> experience the lifeblood of Bangladesh and witness nature’s harmony along its endless waterways.
               </p>
             </div>

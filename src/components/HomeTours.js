@@ -27,7 +27,7 @@ export default function HomeTours() {
 
     return (
         <div className="bg-[#DAEBE8] py-12">
-            <section className="max-w-7xl mx-auto">
+            <section className="w-[90%] lg:max-w-7xl mx-auto">
                 <h2 className="text-3xl text-[#137257] font-bold text-center mb-10">
                     Explore Categories
                 </h2>

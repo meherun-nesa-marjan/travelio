@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function HomeSection() {
     return (
         <div className="bg-[#DAEBE8]">
-            <div className="max-w-7xl mx-auto py-10">
+            <div className="w-[90%] lg:max-w-7xl mx-auto py-10">
                 <div className="bg-white p-10 rounded-xl">
                    <div>
                      <p className="py-5">

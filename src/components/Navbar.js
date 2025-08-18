@@ -17,7 +17,7 @@ export default function Navbar() {
 
   return (
     <div className="bg-[#DAEBE8] shadow-md">
-      <div className="navbar max-w-7xl mx-auto">
+      <div className="navbar w-[90%] lg:max-w-7xl mx-auto">
         {/* Navbar Start */}
         <div className="navbar-start">
           <Link href="/" className="flex items-center gap-2">
@@ -51,7 +51,7 @@ export default function Navbar() {
 
         {/* Navbar End */}
         <div className="navbar-end">
-          <a className="btn bg-[#137257] text-white hidden lg:flex">Book Now</a>
+          <a className="btn bg-[#137257] text-white">Book Now</a>
 
           {/* Mobile Dropdown */}
           <div className="dropdown">

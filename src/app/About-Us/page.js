@@ -43,7 +43,7 @@ export default function AboutUs() {
                 </h2>
             </div>
             <div className="bg-[#DAEBE8] py-10">
-                <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8">
+                <div className="w-[90%] lg:max-w-7xl mx-auto grid md:grid-cols-2 gap-8">
                     {[
                         {
                             title: "Free Cancellation & Booking Policy",
@@ -80,7 +80,7 @@ export default function AboutUs() {
                     ].map((item, idx) => (
                         <div
                             key={idx}
-                            className="p-5 hover:shadow-md transition lg:flex flex-col items-center text-center  rounded-xl"
+                            className="p-5 hover:shadow-md transition flex flex-col items-center text-center  rounded-xl"
                         >
                             <PiButterflyLight size={50} className="text-[#137257] mb-3" />
                             <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
@@ -97,7 +97,7 @@ export default function AboutUs() {
 
             </div>
             <div className="bg-[#DAEBE8] py-10">
-                <div className="max-w-7xl mx-auto">
+                <div className="w-[90%] lg:max-w-7xl mx-auto">
                     <p className="leading-relaxed">
                         We are fully experienced in any private and group tour in Bangladesh offer a solution for visiting Bangladesh to make your travel pleasant. We focus on meeting expectations & satisfaction of every guest visiting our country and try to help you organize your stay in the best way.
                         <br></br>
