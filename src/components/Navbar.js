@@ -10,8 +10,8 @@ export default function Navbar() {
   const navLinks = [
     { name: "Home", href: "/" },
     { name: "Tours", href: "/Tours" },
-    { name: "About Us", href: "/About-us" },
-    { name: "Contact Us", href: "/Contact-us" },
+    { name: "About Us", href: "/About-Us" },
+    { name: "Contact Us", href: "/Contact-Us" },
   ];
 
   return (
