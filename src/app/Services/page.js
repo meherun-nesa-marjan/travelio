@@ -18,7 +18,7 @@ export default function Services() {
 
   return (
    <div className="bg-[#DAEBE8]">
-     <div className="w-7xl mx-auto">
+     <div className="max-w-7xl mx-auto">
       {/* Hero Section */}
       <section className="relative bg-cover bg-center h-96 flex items-center justify-center text-white" style={{ backgroundImage: "url('/images/filmmaking.jpg')" }}>
         <div className="absolute inset-0 bg-black bg-opacity-50"></div>

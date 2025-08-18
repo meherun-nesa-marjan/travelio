@@ -37,7 +37,7 @@ export default function TourDetails() {
 
   return (
     <div className="bg-[#DAEBE8] py-12">
-      <div className="w-7xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
+      <div className="max-w-7xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
         {/* Tour Main Image */}
         <div className="relative w-full h-96">
           <div>

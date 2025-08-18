@@ -4,7 +4,7 @@ import { PiButterflyLight } from "react-icons/pi";
 export default function Footer() {
   return (
    <div className="bg-white">
-     <footer className="footer mx-auto w-7xl sm:footer-horizontal text-base-content p-10">
+     <footer className="footer mx-auto max-w-7xl sm:footer-horizontal text-base-content p-10">
       {/* Brand & Contact */}
       <aside>
         <Link href="/" aria-label="Travelio Home">

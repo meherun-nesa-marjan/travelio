@@ -37,7 +37,7 @@ export default function ToursGrid() {
 
   return (
     <div className="bg-[#DAEBE8] py-12">
-      <section className="w-7xl mx-auto">
+      <section className="max-w-7xl mx-auto">
         <h2 className="text-3xl text-[#137257] font-bold text-center mb-10">
           All Tours
         </h2>

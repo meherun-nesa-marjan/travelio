@@ -4,13 +4,15 @@ import Link from "next/link";
 export default function HomeSection() {
     return (
         <div className="bg-[#DAEBE8]">
-            <div className="w-7xl mx-auto py-10">
+            <div className="max-w-7xl mx-auto py-10">
                 <div className="bg-white p-10 rounded-xl">
-                    <p className="py-5">
+                   <div>
+                     <p className="py-5">
                         Bangladesh is a land of river and smiling people in South Asia, exhilarating mix with fascinating history, vibrant cultures and panoramic beauty of nature is waiting to welcome you. The worlds single largest mangrove forest, ruins of the largest Buddhist monastery, colorful Indigenous groups, the mystery of hilly regions, longest unbroken sea-beach & the flourishing islands, endless tea plantations, and the generous people are a lifetime experience for travelers.
 
                     </p>
-                    <div className="grid md:grid-cols-4 gap-3">
+                   </div>
+                    <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-3">
                         <div className="flex gap-3 items-center">
                             <Image
                                 src="/Images/meet-bangladesh.png"

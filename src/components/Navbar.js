@@ -73,7 +73,7 @@ export default function Navbar() {
             </div>
             <ul
               tabIndex={0}
-              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[100] mt-3 w-52 p-2 shadow"
+              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[100] right-0 mt-3 w-52 p-2 shadow"
             >
               {navLinks.map((link) => (
                 <li key={link.href}>
